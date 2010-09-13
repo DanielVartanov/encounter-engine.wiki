@@ -1,3 +1,4 @@
 Страница в разработке.
 
 ACCEPT_KEYWORDS="~x86" emerge passenger -av
+В /etc/conf.d/apache2 в APACHE2_OPTS добавляем -D PASSENGER
