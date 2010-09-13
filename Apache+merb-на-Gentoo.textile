@@ -6,3 +6,5 @@ ACCEPT_KEYWORDS="~x86" emerge passenger -av
 Перезапускаем апач
 
 /etc/init.d/apache2 restart
+
+Страница в разработке
