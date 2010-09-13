@@ -44,11 +44,12 @@ $ bundle install --without=test</pre>
 h2. Шаг #4, обновляем базу данных
 
 <code>$ bundle exec rake db:migrate</code>
-(по умолчанию база данных хранится в файле <code>db/development.sqlite3</code>)
+
+По умолчанию база данных хранится в файле <code>db/development.sqlite3</code>.
 
 h2. Шаг #5, запускаем сервер
 
-<code>$ bundle exec merb</code>
+<code>$ merb</code>
 
 h2. И всё, смотрим на результаты в браузере :-)
 
