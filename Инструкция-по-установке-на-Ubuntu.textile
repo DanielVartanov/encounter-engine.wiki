@@ -1,0 +1,56 @@
+h2. Прежде, чем начать
+
+Лучше свяжитесь со мной напрямую (ICQ: 44042747, GTalk: daniel.vartanov@gmail.com) и я помогу вам с установкой, вместе пройдём все этапы. На данный момент инструкция ещё не отлажена и в зависимости от конкретной версии операционной системы или даже некоторых программ (версии mysql, например), установка может немного отличаться. 
+Поэтому не стесняйтесь, стучитесь :-)
+
+h2. Шаг #0, подготовка
+
+Обновите списки пакетов:
+
+<pre>$ sudo aptitude update
+$ sudo aptitude upgrade</pre>
+
+Если обновление не производилось ни разу, тогда это займёт некоторое время
+
+h2. Шаг #1, устанавливаем необходимые программы
+
+* Интерпретатор Ruby
+
+<code>$ sudo apt-get install ruby rdoc irb libyaml-ruby libzlib-ruby ri libopenssl-ruby ruby1.8-dev ruby-full build-essential libruby-extras</code>
+
+* Rubygems (менеджер пакетов Ruby)
+
+<pre>$ wget http://production.cf.rubygems.org/rubygems/rubygems-1.3.6.tgz
+$ tar xzvf rubygems-1.3.6.tgz
+$ cd rubygems-1.3.6
+$ sudo ruby setup.rb
+$ sudo ln -s /usr/bin/gem1.8 /usr/bin/gem
+$ sudo gem update --system</pre>
+
+* git (система контроля версий)
+<code>$ sudo apt-get install git git-core</code>
+
+h2. Шаг #2, скачиваем код движка
+
+<code>$ git clone git://github.com/DanielVartanov/encounter-engine.git</code>
+
+h2. Шаг #3, устанавливаем необходимые Ruby-пакеты
+
+<pre>$ sudo apt-get install sqlite3 libsqlite3-dev
+$ sudo gem install bundler
+$ cd encounter-engine
+$ bundle install --without=test</pre>
+
+h2. Шаг #4, обновляем базу данных
+
+<code>$ bundle exec rake db:migrate</code>
+
+По умолчанию база данных хранится в файле <code>db/development.sqlite3</code>.
+
+h2. Шаг #5, запускаем сервер
+
+<code>$ merb</code>
+
+h2. И всё, смотрим на результаты в браузере :-)
+
+Открываем ссылку "http://localhost:4000":http://localhost:4000
