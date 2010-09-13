@@ -3,6 +3,13 @@
 ACCEPT_KEYWORDS="~x86" emerge passenger -av
 В /etc/conf.d/apache2 в APACHE2_OPTS добавляем -D PASSENGER
 
+Приводим секцию файла виртуального  хоста к такому виду 
+<VirtualHost *:80>
+    ServerName localhost
+    DocumentRoot /var/www/localhost
+    RackBaseURI /rack
+</VirtualHost>
+
 Перезапускаем апач
 
 /etc/init.d/apache2 restart
