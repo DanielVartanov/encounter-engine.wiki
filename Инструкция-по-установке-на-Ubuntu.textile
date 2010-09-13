@@ -44,8 +44,7 @@ $ bundle install --without=test</pre>
 h2. Шаг #4, обновляем базу данных
 
 <code>$ bundle exec rake db:migrate</code>
-
-По умолчанию база данных хранится в файле <code>db/development.sqlite3</code>.
+(по умолчанию база данных хранится в файле <code>db/development.sqlite3</code>)
 
 h2. Шаг #5, запускаем сервер
 
