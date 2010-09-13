@@ -14,8 +14,11 @@ ACCEPT_KEYWORDS="~x86" emerge passenger -av
 
 /etc/init.d/apache2 restart
 
+Ставим нужные компоненты мерба.
 gem install merb-core
+gem install merb-mailer
 
+---
 config.ru
 
 require 'rubygems'
