@@ -1,0 +1,76 @@
+h1. Инструкции для Gentoo
+
+h2. Шаги установки для Gentoo Linux
+
+Прежде чем начать обновите дерево портеджей и систему командами:
+
+* <code>root$ emerge --sync</code>
+* <code>root$ emerge -uDav world</code>
+
+Если обновление не производилось ни разу, тогда это займёт некоторое время.
+
+
+h3. Шаг #1. Устанавливаем следующие программы:
+
+* интерпретатор Ruby версии 1.8.x
+* RubyGems
+* git (система контроля версий)
+
+Вы можете сделать это командой:
+
+<code>root$ emerge ruby rubygems git</code>
+
+
+Для проверки запустите:
+
+<code>$ruby --version</code>
+<code>$gem --version</code>
+<code>$git --version</code>
+
+*Если у вас бинарники с префиксами например ruby18 то создайте симлинки.*
+
+h3. Шаг #2. Создаём директорию в которую будем устанавливать движок:
+
+<code>$ mkdir /encounter && cd /encounter</code>
+
+h3. Шаг #3. Скачиваем код движка
+
+<code>$ git clone git://github.com/DanielVartanov/encounter-engine.git</code>
+
+h3. Шаг #4. Устанавливаем ruby-пакеты, находящиеся в директории
+
+<code>$ cd encounter-engine</code>
+
+<code>root$ gem install gems/cache/thor-0.9.9.gem --local</code>
+<code>$ thor merb:gem:redeploy</code>
+
+
+h3. Шаг #5. Конфигурируем доступ к серверу баз данных
+
+В качестве БД используем MySQL. Так как с SQLite возникли проблемы:
+
+Если MySQL не установлен то это можно сделать командой:
+
+<code>$ emerge mysql mysql-ruby</code>
+
+О настройке mysql-сервера обращайтесь к соответствующей документации.
+
+<code>$ cp config/database.yml.sample config/database.yml</code>
+
+Создаём базу данных:
+
+<code>$ mysql -u root -p</code>
+
+Вводим пароль рута и далее выполняем команду:
+
+<code>mysql> CREATE DATABASE <database-name></code> в качестве <database-name> используеться имя БД например en.
+
+Редактируем секцию :development: файла config/database.yml, вносим данные доступа. 
+
+<code>$ nano config/database.yml</code>
+
+Запускаем сервер командой bin/merb
+
+Сервер будет доступен по адресу http://localhost:4000/
+
+Раздел :development: 
