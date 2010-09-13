@@ -1,2 +1,3 @@
-[[Инструкции по установке]]
+"Инструкции по установке на Ubuntu и FreeBSD":http://wiki.github.com/DanielVartanov/encounter-engine/268690/17
 [[Инструкции по установке на Gentoo]]
+"-Спасти вселенную- Написать новую инструкцию":http://github.com/DanielVartanov/encounter-engine/wikis/new
