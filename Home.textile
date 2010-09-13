@@ -1,4 +1,1 @@
-"Инструкции по установке на Ubuntu":http://wiki.github.com/DanielVartanov/encounter-engine/ubuntu
-"Инструкции по установке на Gentoo /незакончено/":http://wiki.github.com/DanielVartanov/encounter-engine/gentoo ("_дописать!_":http://github.com/DanielVartanov/encounter-engine/wikis/gentoo/edit)
-
-You are always welcome для "написания новой инструкции":http://github.com/DanielVartanov/encounter-engine/wikis/new :-)
+Welcome to the encounter-engine wiki!
