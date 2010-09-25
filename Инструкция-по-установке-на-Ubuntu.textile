@@ -20,11 +20,7 @@ h2. Шаг #1, устанавливаем необходимые програм�
 
 * Rubygems (менеджер пакетов Ruby)
 
-<pre>$ wget http://production.cf.rubygems.org/rubygems/rubygems-1.3.6.tgz
-$ tar xzvf rubygems-1.3.6.tgz
-$ cd rubygems-1.3.6
-$ sudo ruby setup.rb
-$ sudo ln -s /usr/bin/gem1.8 /usr/bin/gem
+<pre>$ sudo apt-get install rubygems
 $ sudo gem update --system</pre>
 
 * git (система контроля версий)
