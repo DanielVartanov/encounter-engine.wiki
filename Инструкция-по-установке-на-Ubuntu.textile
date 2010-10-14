@@ -1,7 +1,6 @@
 h2. Прежде, чем начать
 
-Лучше свяжитесь со мной напрямую (ICQ: 44042747, GTalk: daniel.vartanov@gmail.com) и я помогу вам с установкой, вместе пройдём все этапы. На данный момент инструкция ещё не отлажена и в зависимости от конкретной версии операционной системы или даже некоторых программ (версии mysql, например), установка может немного отличаться. 
-Поэтому не стесняйтесь, стучитесь :-)
+Не стесняйтесь связаться со мной напрямую (GTalk: daniel.vartanov@gmail.com, ICQ: 44042747), я помогу с установкой. 
 
 h2. Шаг #0, подготовка
 
@@ -15,7 +14,7 @@ $ sudo aptitude upgrade</pre>
 h2. Шаг #1, устанавливаем необходимые программы
 
 * Установка пакетов
-<code>$ sudo apt-get install ruby rdoc irb libyaml-ruby libzlib-ruby ri libopenssl-ruby ruby1.8-dev ruby-full build-essential libruby-extras git git-core sqlite3 libsqlite3-dev libxml2 libxml2-dev libxslt1-dev rubygems</code>
+<code>$ sudo apt-get install ruby rdoc irb libyaml-ruby libzlib-ruby ri libopenssl-ruby ruby1.8-dev ruby-full build-essential libruby-extras git-core sqlite3 libsqlite3-dev libxml2 libxml2-dev libxslt1-dev rubygems</code>
 
 * Обновление Rubygems (менеджер пакетов Ruby)
 
