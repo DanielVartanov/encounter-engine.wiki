@@ -28,7 +28,7 @@ h2. Шаг #3, устанавливаем необходимые Ruby-пакет
 
 <pre>$ sudo gem install bundler
 $ cd encounter-engine
-$ bundle install --without=test</pre>
+$ bundle install</pre>
 
 h2. Шаг #4, обновляем базу данных
 
