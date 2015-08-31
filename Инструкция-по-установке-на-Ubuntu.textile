@@ -12,26 +12,25 @@ $ sudo apt-get upgrade</pre>
 
 h2. Шаг #1, устанавливаем Ruby
 
-<code>
+<pre>
 $ sudo apt-get install curl
 $ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
 $ \curl -sSL https://get.rvm.io | bash -s stable --ruby=1.8.7
 $ source ~/.rvm/scripts/rvm
 $ rvm use 1.8.7
-</code>
+</pre>
 
-h2. Шаг #2, скачиваем код движка
+h2. Шаг #2, устанавливаем движок
 
-<code>$ git clone git://github.com/DanielVartanov/encounter-engine.git</code>
-
-h2. Шаг #3, устанавливаем необходимые Ruby-пакеты
-
-<pre>$ cd encounter-engine
+<pre>
+$ git clone git://github.com/DanielVartanov/encounter-engine.git
+$ cd encounter-engine
 $ gem install bundler
 $ bundle install
-$ bundle exec rake db:migrate</pre>
+$ bundle exec rake db:migrate
+</pre>
 
-h2. Шаг #5, запускаем сервер
+h2. Шаг #3, запускаем сервер
 
 <code>$ bundle exec merb</code>
 
