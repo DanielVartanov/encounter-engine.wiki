@@ -1,24 +1,24 @@
 h2. Прежде, чем начать
 
-Не стесняйтесь связаться со мной напрямую (GTalk: daniel.vartanov@gmail.com, ICQ: 44042747), я помогу с установкой. 
+Не стесняйтесь связаться со мной напрямую (dan@vartanov.net), я помогу с установкой. 
 
 h2. Шаг #0, подготовка
 
 Обновите списки пакетов:
 
-<pre>$ sudo aptitude update
-$ sudo aptitude upgrade</pre>
+<pre>$ sudo apt-get update
+$ sudo apt-get upgrade</pre>
 
-Если обновление не производилось ни разу, тогда это займёт некоторое время
 
-h2. Шаг #1, устанавливаем необходимые программы
+h2. Шаг #1, устанавливаем Ruby
 
-* Установка пакетов
-<code>$ sudo apt-get install ruby rdoc irb libyaml-ruby libzlib-ruby ri libopenssl-ruby ruby1.8-dev ruby-full build-essential libruby-extras git-core sqlite3 libsqlite3-dev libxml2 libxml2-dev libxslt1-dev rubygems</code>
-
-* Обновление Rubygems (менеджер пакетов Ruby)
-
-<code>$ sudo gem update --system</code>
+<code>
+$ sudo apt-get install curl
+$ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+$ \curl -sSL https://get.rvm.io | bash -s stable --ruby=1.8.7
+$ source ~/.rvm/scripts/rvm
+$ rvm use 1.8.7
+</code>
 
 h2. Шаг #2, скачиваем код движка
 
@@ -26,14 +26,10 @@ h2. Шаг #2, скачиваем код движка
 
 h2. Шаг #3, устанавливаем необходимые Ruby-пакеты
 
-<pre>$ sudo gem install bundler
-$ cd encounter-engine
-$ bundle install</pre>
-
-h2. Шаг #4, обновляем базу данных
-
-<code>$ bundle exec rake db:migrate</code>
-(по умолчанию база данных хранится в файле <code>db/development.sqlite3</code>)
+<pre>$ cd encounter-engine
+$ gem install bundler
+$ bundle install
+$ bundle exec rake db:migrate</pre>
 
 h2. Шаг #5, запускаем сервер
 
