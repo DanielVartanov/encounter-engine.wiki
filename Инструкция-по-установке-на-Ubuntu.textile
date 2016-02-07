@@ -25,8 +25,8 @@ h2. Шаг #2, устанавливаем движок
 <pre>
 $ git clone --recursive git://github.com/DanielVartanov/encounter-engine.git
 $ cd encounter-engine
-$ gem install bundler --without test production
-$ bundle install
+$ gem install bundler
+$ bundle install --without test production
 $ bundle exec rake db:migrate
 </pre>
 
