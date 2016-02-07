@@ -32,7 +32,7 @@ $ bundle exec rake db:migrate
 
 h2. Шаг #3, запускаем сервер
 
-<code>$ bundle exec merb</code>
+<code>$ bundle exec merb -a thin</code>
 
 h2. И всё, смотрим на результаты в браузере :-)
 
