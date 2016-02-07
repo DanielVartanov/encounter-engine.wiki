@@ -13,7 +13,7 @@ $ sudo apt-get upgrade</pre>
 h2. Шаг #1, устанавливаем Ruby
 
 <pre>
-$ sudo apt-get install curl libsqlite3-dev
+$ sudo apt-get install curl libsqlite3-dev git
 $ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
 $ \curl -sSL https://get.rvm.io | bash -s stable --ruby=2.3.0
 $ source ~/.rvm/scripts/rvm
