@@ -23,7 +23,7 @@ $ rvm use 2.3.0
 h2. Шаг #2, устанавливаем движок
 
 <pre>
-$ git clone git://github.com/DanielVartanov/encounter-engine.git
+$ git clone --recursive git://github.com/DanielVartanov/encounter-engine.git
 $ cd encounter-engine
 $ gem install bundler
 $ bundle install
